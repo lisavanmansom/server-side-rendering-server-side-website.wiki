@@ -31,3 +31,21 @@ Debriefing
 Debriefing antwoord
 
 ### Teamcanvas
+
+Aantekeningen
+
+1e fase gaan we richten op klanken leren, via verhaal vorm - realisatie door ons
+
+universiteiten moeten hun data kunnen leveren, dus de opzet met duidelijk zijn 
+
+Wat we doen: methode voor ontwikkeling van taal bij kinderen (0-4), ontwikkeling voor kinderen van een 2e taal
+Waarom: kinderen worden geboren met het vermogen om 2 talen te leren, we willen ouders de kans geven om hun kinderen talen te leren die ze zelf niet kunnen. 
+
+Het wordt een webapp
+
+Wij focussen nu op de leeftijd 0-1
+
+Visuals zijn er nu nog niet
+
+
+
