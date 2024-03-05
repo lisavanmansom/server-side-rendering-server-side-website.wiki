@@ -85,11 +85,19 @@ HvA Frontend Design and Development
 ### Loop
 
 ```
-<ul>
-    <% stories.forEach(story => { %>
-      <li><%= story.title %></li>
-    <% }) %>
-  </ul>
+<% if (stories && stories.length > 0) { %>
+    <ul>
+      <% stories.forEach(story => { %>
+        <li><img id="storyImage" src="<%= story.image %>.jpg" 
+          onerror="this.onerror=null;this.src='Placeholder-1.png';">
+            <h3><%= story.title %></h3>
+            <p><%= story.summary %></p>
+        </li>
+      <% }) %>
+    </ul>
+  <% } else { %>
+    <p>No stories available.</p>
+  <% } %>
 ```
 
 ### Root
