@@ -81,3 +81,14 @@ HvA Frontend Design and Development
 
 <img width="500" alt="Scherm­afbeelding 2024-03-05 om 11 21 55" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/cc032bce-38d0-46b1-b494-48cc59c9ce81">
 
+## Bouwen
+### Loop
+
+```
+<ul>
+    <% stories.forEach(story => { %>
+      <li><%= story.title %></li>
+    <% }) %>
+  </ul>
+```
+
