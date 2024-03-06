@@ -144,5 +144,10 @@ HvA Frontend Design and Development
 ## Ontwerpen
 ### UML Diagram
 
+Op woensdag ben ik begonnen met schetsen van een UML Diagram, hier staat mijn Node-code van de routes, welke data wordt geladen en doorgegeven, hierdoor is het duidelijk hoe de server-side code werkt. 
+
+[UML Diagram instructions](https://github.com/fdnd-task/server-side-rendering-uml-diagram/blob/main/docs/INSTRUCTIONS.md)
+
 <img width="600" alt="Scherm­afbeelding 2024-03-06 om 12 39 25" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/14bfdd38-79ab-4f09-9892-13f2d9b8c0f7">
 
+# Woensdag 6 maart
