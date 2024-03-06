@@ -140,4 +140,9 @@ HvA Frontend Design and Development
   --method-5: #FFA02E;
 }
 ```
+# Woensdag 6 maart
+## Ontwerpen
+### UML Diagram
+
+<img width="600" alt="Scherm­afbeelding 2024-03-06 om 12 39 25" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/14bfdd38-79ab-4f09-9892-13f2d9b8c0f7">
 
