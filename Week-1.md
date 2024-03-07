@@ -190,3 +190,7 @@ app.get('/lessons', function(request, response) {
 
       </a></li><% }) %>
 ```
+
+## Testen
+### Lighthouse test
+<img width="400" alt="Scherm­afbeelding 2024-03-07 om 13 53 14" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/73bc270c-d261-4c3a-ad3a-46647387f7f4">
