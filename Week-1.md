@@ -150,4 +150,43 @@ Op woensdag ben ik begonnen met schetsen van een UML Diagram, hier staat mijn No
 
 <img width="600" alt="Scherm­afbeelding 2024-03-06 om 12 39 25" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/14bfdd38-79ab-4f09-9892-13f2d9b8c0f7">
 
-# Woensdag 6 maart
+# donderdag 7 maart
+## Bouwen
+### Server routes aanpassing
+
+```
+app.get('/lessons', function(request, response) {
+  Promise.all([
+  fetchJson('https://fdnd-agency.directus.app/items/tm_story'),
+  fetchJson('https://fdnd-agency.directus.app/items/tm_language'),
+  fetchJson('https://fdnd-agency.directus.app/items/tm_playlist'),
+  fetchJson('https://fdnd-agency.directus.app/items/tm_audio')]).then(([storyData, languageData, playlistData, audioData]) => {
+    response.render('lessons', {stories: storyData.data, 
+      language: languageData.data,
+      playlist: playlistData.data,
+      audio: audioData.data})
+  });
+})
+```
+
+### Data inladen
+
+```
+  <ul><% playlist.forEach(playlist => { %>
+    <li><a>
+        <figure>
+            <img src="https://fdnd-agency.directus.app/assets/<%= playlist.image %>" 
+            onerror="this.onerror=null;this.src='Placeholder-1.png';" alt="playlist">
+
+        <figcaption><%= playlist.title %></figcaption></figure>
+
+        <button aria-label="play">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="12" fill="#F3A22A"/>
+          <rect width="16.8" height="16.8" transform="translate(3.59961 3.6001)" fill="#F3A22A"/>
+          <path d="M17.0874 13.0614C17.7817 12.5242 17.7817 11.476 17.0874 10.9387C14.9891 9.31514 12.6461 8.03543 10.146 7.14749L9.68929 6.98528C8.8155 6.67494 7.89254 7.26613 7.77425 8.16812C7.44374 10.6883 7.44374 13.3119 7.77425 15.832C7.89254 16.734 8.8155 17.3252 9.68929 17.0148L10.146 16.8526C12.6461 15.9647 14.9891 14.685 17.0874 13.0614Z" fill="white"/>
+        </svg></button>
+
+      <p>31 min. 55sec</p>
+
+      </a></li><% }) %>
+```
