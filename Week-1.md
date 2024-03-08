@@ -150,6 +150,13 @@ Op woensdag ben ik begonnen met schetsen van een UML Diagram, hier staat mijn No
 
 <img width="600" alt="Scherm­afbeelding 2024-03-06 om 12 39 25" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/14bfdd38-79ab-4f09-9892-13f2d9b8c0f7">
 
+
+**Deze opdracht is done als:**
+
+* Er is een UML Diagram uitgewerkt met logica / structuur van je Node-code;
+* Het UML Diagram toont pseudo-code die nodig is voor het laden van databen/of het posten van data en renderen van HTML;
+* Het UML Diagram is gedocumenteerd in de Wiki van de leertaak.
+
 # donderdag 7 maart
 ## Bouwen
 ### Server routes aanpassing
