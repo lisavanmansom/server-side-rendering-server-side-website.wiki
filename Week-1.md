@@ -208,7 +208,7 @@ app.get('/lessons', function(request, response) {
 
 Fallback is netjes dat je daar al aan hebt gedacht, bij language-img, story-img en met "stories not available". Ook handig dat je via een Active aangeeft in de navigatie waar je bent.
 
-Bij de onderstaande code klopt er nog iets niet, hier kan je nog naar kijken
+Bij de onderstaande code klopt er nog iets niet, hier kan je nog naar kijken:
 ```
 app.get('/lessons/:id', function(request, response){
   fetchJson('https://fdnd-agency.directus.app/items/tm_story?filter={"id":' + request.params.id + '}').then((storyData) => {
