@@ -201,3 +201,18 @@ app.get('/lessons', function(request, response) {
 ## Testen
 ### Lighthouse test
 <img width="400" alt="Scherm­afbeelding 2024-03-07 om 13 53 14" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/73bc270c-d261-4c3a-ad3a-46647387f7f4">
+
+# Vrijdag 8 maart
+## Testen
+### Code-design review
+
+Fallback is netjes dat je daar al aan hebt gedacht, bij language-img, story-img en met "stories not available". Ook handig dat je via een Active aangeeft in de navigatie waar je bent.
+
+Bij de onderstaande code klopt er nog iets niet, hier kan je nog naar kijken
+```
+app.get('/lessons/:id', function(request, response){
+  fetchJson('https://fdnd-agency.directus.app/items/tm_story?filter={"id":' + request.params.id + '}').then((storyData) => {
+    response.render('lessons', {stories: storyData.data})
+  });
+})
+```
