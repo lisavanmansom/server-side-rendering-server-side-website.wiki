@@ -276,4 +276,7 @@ hamburger.addEventListener("click", () => {
 ```
 
 # Woensdag 13 maart
-## Bouwen
+## Testen
+### Kleuranalyse
+
+<img height="200" alt="Scherm­afbeelding 2024-03-13 om 08 46 11" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/5ab6583c-05af-401c-8733-cc8907a4a410">
