@@ -1,4 +1,7 @@
 # Maandag 11 maart
+
+**Op deze dag was ik ziek hierdoor heb ik minder aan het project kunnen werken**
+
 ## Bouwen
 ### Navigatie werkend maken met Javascript
 
@@ -55,8 +58,11 @@ hamburger.addEventListener("click", () => {
 });
 
 ```
+# Dinsdag 12 maart
+**Op deze dag was ik ziek hierdoor heb ik minder aan het project kunnen werken**
 
 # Woensdag 13 maart
+**Op deze dag was ik ziek hierdoor heb ik minder aan het project kunnen werken**
 ## Testen
 ### Kleuranalyse
 
