@@ -280,3 +280,11 @@ hamburger.addEventListener("click", () => {
 ### Kleuranalyse
 
 <img height="200" alt="Scherm­afbeelding 2024-03-13 om 08 46 11" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/5ab6583c-05af-401c-8733-cc8907a4a410">
+
+### HTML-validator
+
+Om het verder te testen heb ik de html-validator gedaan. Als eerste resultaat kreeg ik 33 errors, daar heb ik op dit moment 16 van gemaakt.
+
+<img width="1250" alt="Scherm­afbeelding 2024-03-13 om 09 37 15" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/bcef06f2-9d72-47c6-ac62-e89ee2b9be0b">
+<img width="1250" alt="Scherm­afbeelding 2024-03-13 om 09 37 30" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/848ff7b7-ce92-4ab2-8fb3-a0facb176893">
+
