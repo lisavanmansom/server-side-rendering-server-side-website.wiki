@@ -1,6 +1,6 @@
 # Maandag 11 maart
 
-**Op deze dag was ik ziek hierdoor heb ik minder aan het project kunnen werken**
+**Op deze dag was ik ziek, hierdoor heb ik minder aan het project kunnen werken.**
 
 ## Bouwen
 ### Navigatie werkend maken met Javascript
@@ -59,14 +59,20 @@ hamburger.addEventListener("click", () => {
 
 ```
 # Dinsdag 12 maart
-**Op deze dag was ik ziek hierdoor heb ik minder aan het project kunnen werken**
+**Op deze dag was ik ziek, hierdoor heb ik minder aan het project kunnen werken.**
 
 # Woensdag 13 maart
-**Op deze dag was ik ziek hierdoor heb ik minder aan het project kunnen werken**
+**Op deze dag was ik ziek, hierdoor heb ik minder aan het project kunnen werken.**
 ## Testen
 ### Kleuranalyse
 
+Ik heb de voorkomende kleurencombinaties getest op de toegankelijkheidsprincipe. Daaruit kwam het resultaat dat veel elementen niet genoeg contrast hebben om toegankelijk te zijn. Ik heb waar aanpassingen moesten worden gedaan aanpassing aangebracht. 
+
 <img height="200" alt="Scherm­afbeelding 2024-03-13 om 08 46 11" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/5ab6583c-05af-401c-8733-cc8907a4a410">
+<img height="200" alt="Scherm­afbeelding 2024-03-13 om 15 44 54" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/01f0a1bc-c663-40cc-b538-764746c14737">
+<img height="200" alt="Scherm­afbeelding 2024-03-13 om 15 45 12" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/eaa13ffc-8610-474c-8dca-5cf07ce8428c">
+<img height="200" alt="Scherm­afbeelding 2024-03-13 om 15 45 27" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/509e59e3-92b6-41b1-85fc-649952fa0422">
+<img height="200" alt="Scherm­afbeelding 2024-03-13 om 15 45 34" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/8273d46e-5cee-4669-bd6e-c57ecf03db59">
 
 ### HTML-validator
 
