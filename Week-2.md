@@ -87,3 +87,7 @@ Verder heb ik woensdag zoveel mogelijk gebouwd, het eindresultaat heb ik in een 
 
 <img width="296" alt="Scherm­afbeelding 2024-03-13 om 15 24 24" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/b7a03561-20c1-472a-91b9-91008308948b">
 
+## integreren
+
+https://server-side-rendering-server-side-website-zxns.onrender.com
+
