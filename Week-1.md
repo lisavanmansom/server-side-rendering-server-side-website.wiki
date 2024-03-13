@@ -216,3 +216,64 @@ app.get('/lessons/:id', function(request, response){
   });
 })
 ```
+
+# Maandag 11 maart
+## Bouwen
+### Navigatie werkend maken met Javascript
+
+Op maandag begon ik met de navigatie werkend te maken, eerst heb ik css-classes aangemaakt en daarna heb ik die werkend gemaakt met Javascript.
+
+**CSS**
+
+```
+/* Javascript classes aanpassingen */
+.nav-active {
+  position: absolute; top: 0; right: 0; left: 0;
+
+  transition: all 0.3s ease-in-out;
+  -webkit-transition: all 0.3s ease-in-out;
+}
+
+.navigatie {
+  position: absolute; top: -1000px; right: 0; left: 0;
+  
+  transition: all 0.3s ease-in-out;
+  -webkit-transition: all 0.3s ease-in-out;
+}
+
+.hamburger.active-bar .bar:nth-child(2){
+  opacity: 0;
+}
+
+.hamburger.active-bar .bar:nth-child(1){
+  transform: translateY(13px) rotate(45deg);
+  background-color: var(--black);
+}
+
+.hamburger.active-bar .bar:nth-child(3){
+  transform: translateY(-9px) rotate(-45deg);
+  background-color: var(--black);
+}
+
+.hamburger.active-bar {
+  background-color: var(--white);
+}
+```
+
+**Javascript**
+
+```
+let hamburger = document.querySelector('.hamburger')
+let navMenu = document.querySelector('.navigatie')
+
+hamburger.addEventListener("click", () => { 
+ navMenu.classList.toggle('nav-active');
+ navMenu.classList.toggle('navigatie');
+ hamburger.classList.toggle('active-bar');
+
+});
+
+```
+
+# Woensdag 13 maart
+## Bouwen
