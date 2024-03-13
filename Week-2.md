@@ -74,3 +74,10 @@ Om het verder te testen heb ik de html-validator gedaan. Als eerste resultaat kr
 
 <img width="1250" alt="Scherm­afbeelding 2024-03-13 om 09 37 15" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/bcef06f2-9d72-47c6-ac62-e89ee2b9be0b">
 <img width="1250" alt="Scherm­afbeelding 2024-03-13 om 09 37 30" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/848ff7b7-ce92-4ab2-8fb3-a0facb176893">
+
+## Bouwen
+
+Verder heb ik woensdag zoveel mogelijk gebouwd, het eindresultaat heb ik in een mockup gezet.
+
+<img width="296" alt="Scherm­afbeelding 2024-03-13 om 15 24 24" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/b7a03561-20c1-472a-91b9-91008308948b">
+
