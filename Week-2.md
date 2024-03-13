@@ -87,7 +87,18 @@ Verder heb ik woensdag zoveel mogelijk gebouwd, het eindresultaat heb ik in een 
 
 <img width="296" alt="Scherm­afbeelding 2024-03-13 om 15 24 24" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/b7a03561-20c1-472a-91b9-91008308948b">
 
-## integreren
+## Integreren
+### Live zetten
+
+Om de website live te zetten heb ik gebruik gemaakt van [Render](https://render.com/) en ben ik deze stappen doorlopen:
+
+* Klik op new +;
+* Kies Web Service;
+* Build endeploy from vanuit je Git repository;
+* Connect je repository;
+* Volg de aangegeven stappen;
+* Deploy je website en ga live;
+* De website staat nu live;
 
 https://server-side-rendering-server-side-website-zxns.onrender.com
 
