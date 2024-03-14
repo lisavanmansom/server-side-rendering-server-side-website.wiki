@@ -21,3 +21,7 @@
 Bij het contrastprobleem zou je een groene of paarse outline kunnen plaatsen om de witte tekst of icoon. De kleuren zijn nog niet helemaal vast dus je kan ze veranderen totdat het toegankelijk is. Bij de play-button kan je misschien ook het blauw gebruiken.
 
 Scrollbar -> swipebaar maken.
+
+***
+
+Volgende sprint zal de focus liggen  op het toevoegen van playlist. De volgende sprintreview zal plaats vinden op 4 april om 10.00.
