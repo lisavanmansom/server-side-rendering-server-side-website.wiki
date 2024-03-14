@@ -102,3 +102,8 @@ Om de website live te zetten heb ik gebruik gemaakt van [Render](https://render.
 
 https://server-side-rendering-server-side-website-zxns.onrender.com
 
+# Donderdag
+## Testen
+### Lighthouse test
+
+<img width="408" alt="Scherm­afbeelding 2024-03-14 om 10 06 32" src="https://github.com/lisavanmansom/server-side-rendering-server-side-website/assets/144007419/ea172ed8-a5a5-45ee-8654-393d2510214d">
