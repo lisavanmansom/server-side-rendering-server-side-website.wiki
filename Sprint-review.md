@@ -11,5 +11,13 @@
 * In het verhaal een knopje waar je snelle aanpassingen kan maken toevoegen;
 * Talen toevoegen aan de playlist;
 * Bij suggested playlist kan eventueel nog bij waarom (dit is voor later);
+* Homepage animeren;
+* Smart zoekbalk, als je zoekt dat je gelijk resultaat krijgt;
+* Als je sorteert op taal is het een andere manier van sorteren, sorteren op een spreker (5 sorteer mogelijkheden);
+* Stories in de breedte, bij all stories, blijft dezelfde breedte bij responsive design. In de breedte zie je steeds meer verhalen dan;
 
 ## Feedback
+
+Bij het contrastprobleem zou je een groene of paarse outline kunnen plaatsen om de witte tekst of icoon. De kleuren zijn nog niet helemaal vast dus je kan ze veranderen totdat het toegankelijk is. Bij de play-button kan je misschien ook het blauw gebruiken.
+
+Scrollbar -> swipebaar maken.
