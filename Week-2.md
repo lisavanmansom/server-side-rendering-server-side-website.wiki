@@ -102,7 +102,7 @@ Om de website live te zetten heb ik gebruik gemaakt van [Render](https://render.
 
 https://server-side-rendering-server-side-website-zxns.onrender.com
 
-# Donderdag
+# Donderdag 14 maart
 ## Testen
 ### Lighthouse test
 
